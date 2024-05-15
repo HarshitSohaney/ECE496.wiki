@@ -3,13 +3,25 @@
 # Template:
 
 ## Date
-### Attendees:
+**Attendees:**
 
-### Meeting Agenda: 
+**Meeting Agenda**
+
 * 
-### Notes:
+
+**Notes**
+
 * 
-### Action items:
+
+**Action items**
+
 * 
-### Next Meeting:
+
+**Next Meeting**
+
 * 
+
+
+***
+
+
