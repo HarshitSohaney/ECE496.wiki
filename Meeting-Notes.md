@@ -24,6 +24,8 @@
 
 ***
 
+# Notes
+
 ## Tuesday, June 4, 2024
 **Attendees:**
 Salma, Harshit, Yunjia, Anne, Meghna
